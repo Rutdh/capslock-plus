@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/capslock_plus.log
+/build/
+/dist/
+/main.spec
